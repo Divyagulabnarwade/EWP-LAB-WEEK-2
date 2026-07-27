@@ -3,59 +3,83 @@
 <head>
     <title>Student Registration</title>
 </head>
+
 <body>
 
-    <h1>Student Registration Form</h1>
+    <center>
 
-    <form>
+        <h1>Student Registration Form</h1>
 
-        <label>Full Name:</label>
-        <input type="text" required>
-        <br><br>
+        <form>
 
-        <label>Email:</label>
-        <input type="email" required>
-        <br><br>
+            <label>Full Name:</label><br>
+            <input type="text" name="fullname" required>
+            <br><br>
 
-        <label>Phone Number:</label>
-        <input type="tel" pattern="[0-9]{10}" required>
-        <br><br>
+            <label>Email:</label><br>
+            <input type="email" name="email" required>
+            <br><br>
 
-        <label>Date of Birth:</label>
-        <input type="date" required>
-        <br><br>
+            <label>Phone Number:</label><br>
+            <input type="tel"
+                   name="phone"
+                   pattern="[0-9]{10}"
+                   placeholder="Enter 10-digit number"
+                   required>
+            <br><br>
 
-        <label>Gender:</label>
-        <input type="radio" name="gender" required> Male
-        <input type="radio" name="gender"> Female
-        <input type="radio" name="gender"> Other
-        <br><br>
+            <label>Date of Birth:</label><br>
+            <input type="date" name="dob" required>
+            <br><br>
 
-        <label>Course:</label>
-        <select required>
-            <option value="">Select Course</option>
-            <option>B.Tech AI & ML</option>
-            <option>B.Tech CSE</option>
-            <option>B.Tech ECE</option>
-        </select>
-        <br><br>
+            <label>Gender:</label><br>
+            <input type="radio" name="gender" value="Male" required>
+            Male
 
-        <label>Password:</label>
-        <input type="password" minlength="8" required>
-        <br><br>
+            <input type="radio" name="gender" value="Female">
+            Female
 
-        <label>Address:</label><br>
-        <textarea required></textarea>
-        <br><br>
+            <input type="radio" name="gender" value="Other">
+            Other
 
-        <input type="checkbox" required>
-        I agree to the terms and conditions
-        <br><br>
+            <br><br>
 
-        <input type="submit" value="Register">
-        <input type="reset" value="Clear">
+            <label>Course:</label><br>
+            <select name="course" required>
+                <option value="">-- Select Course --</option>
+                <option value="AIML">B.Tech AI & ML</option>
+                <option value="CSE">B.Tech CSE</option>
+                <option value="ECE">B.Tech ECE</option>
+            </select>
 
-    </form>
+            <br><br>
+
+            <label>Password:</label><br>
+            <input type="password"
+                   name="password"
+                   minlength="8"
+                   required>
+            <br><br>
+
+            <label>Address:</label><br>
+            <textarea name="address"
+                      rows="4"
+                      cols="30"
+                      required></textarea>
+
+            <br><br>
+
+            <input type="checkbox" required>
+            I agree to the terms and conditions
+
+            <br><br>
+
+            <input type="submit" value="Register">
+            <input type="reset" value="Clear">
+
+        </form>
+
+    </center>
 
 </body>
 </html>
