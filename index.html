@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+</head>
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <form>
+
+        <label>Full Name:</label>
+        <input type="text" required>
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" required>
+        <br><br>
+
+        <label>Phone Number:</label>
+        <input type="tel" pattern="[0-9]{10}" required>
+        <br><br>
+
+        <label>Date of Birth:</label>
+        <input type="date" required>
+        <br><br>
+
+        <label>Gender:</label>
+        <input type="radio" name="gender" required> Male
+        <input type="radio" name="gender"> Female
+        <input type="radio" name="gender"> Other
+        <br><br>
+
+        <label>Course:</label>
+        <select required>
+            <option value="">Select Course</option>
+            <option>B.Tech AI & ML</option>
+            <option>B.Tech CSE</option>
+            <option>B.Tech ECE</option>
+        </select>
+        <br><br>
+
+        <label>Password:</label>
+        <input type="password" minlength="8" required>
+        <br><br>
+
+        <label>Address:</label><br>
+        <textarea required></textarea>
+        <br><br>
+
+        <input type="checkbox" required>
+        I agree to the terms and conditions
+        <br><br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear">
+
+    </form>
+
+</body>
+</html>
