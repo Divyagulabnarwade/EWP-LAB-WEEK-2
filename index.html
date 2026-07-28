@@ -1,85 +1,88 @@
-<!DOCTYPE html>
+<!doctype html>
 <html>
-<head>
-    <title>Student Registration</title>
-</head>
+  <head>
+    <title>Registration</title>
+  </head>
 
-<body>
-
+  <body>
     <center>
+      <h1>Registration Form</h1>
 
-        <h1>Student Registration Form</h1>
+      <form>
+        <label>Full Name:</label><br />
+        <input type="text" name="fullname" required />
+        <br /><br />
 
-        <form>
+        <label>Email:</label><br />
+        <input type="email" name="email" required />
+        <br /><br />
 
-            <label>Full Name:</label><br>
-            <input type="text" name="fullname" required>
-            <br><br>
+        <label>Phone Number:</label><br />
+        <input
+          type="tel"
+          name="phone"
+          pattern="[0-9]{10}"
+          placeholder="Enter 10-digit number"
+          required
+        />
+        <br /><br />
 
-            <label>Email:</label><br>
-            <input type="email" name="email" required>
-            <br><br>
+        <label>Date of Birth:</label><br />
+        <input type="date" name="dob" required />
+        <br /><br />
 
-            <label>Phone Number:</label><br>
-            <input type="tel"
-                   name="phone"
-                   pattern="[0-9]{10}"
-                   placeholder="Enter 10-digit number"
-                   required>
-            <br><br>
+        <label>Gender:</label><br />
 
-            <label>Date of Birth:</label><br>
-            <input type="date" name="dob" required>
-            <br><br>
+        <input type="radio" name="gender" value="Male" required />
+        Male
 
-            <label>Gender:</label><br>
-            <input type="radio" name="gender" value="Male" required>
-            Male
+        <input type="radio" name="gender" value="Female" />
+        Female
 
-            <input type="radio" name="gender" value="Female">
-            Female
+        <input type="radio" name="gender" value="Other" />
+        Other
 
-            <input type="radio" name="gender" value="Other">
-            Other
+        <br /><br />
 
-            <br><br>
+        <label>Course:</label><br />
 
-            <label>Course:</label><br>
-            <select name="course" required>
-                <option value="">-- Select Course --</option>
-                <option value="AIML">B.Tech AI & ML</option>
-                <option value="CSE">B.Tech CSE</option>
-                <option value="ECE">B.Tech ECE</option>
-            </select>
+        <select name="course" required>
+          <option value="">-- Select Course --</option>
+          <option value="AIML">B.Tech AI & ML</option>
+          <option value="CSE">B.Tech CSE</option>
+          <option value="ECE">B.Tech ECE</option>
+        </select>
 
-            <br><br>
+        <br /><br />
 
-            <label>Password:</label><br>
-            <input type="password"
-                   name="password"
-                   minlength="8"
-                   required>
-            <br><br>
+        <label>Password:</label><br />
 
-            <label>Address:</label><br>
-            <textarea name="address"
-                      rows="4"
-                      cols="30"
-                      required></textarea>
+        <input type="password" name="password" minlength="8" required />
 
-            <br><br>
+        <br /><br />
 
-            <input type="checkbox" required>
-            I agree to the terms and conditions
+        <label>Address:</label><br />
 
-            <br><br>
+        <textarea name="address" rows="4" cols="30" required></textarea>
 
-            <input type="submit" value="Register">
-            <input type="reset" value="Clear">
+        <br /><br />
 
-        </form>
+        <input type="checkbox" required />
+        I agree to the terms and conditions
 
+        <br /><br />
+
+        <input type="submit" value="Register" />
+        <input type="reset" value="Clear" />
+      </form>
+
+      <br /><br />
+
+      <!-- Back button added -->
+      <a href="home.html">
+        <button type="button">Back to Home</button>
+      </a>
     </center>
-
-</body>
+  </body>
 </html>
+
